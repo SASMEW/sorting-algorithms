@@ -21,7 +21,7 @@ int main() {
     }
     printmass(n, mass);
     int g, h;
-    cout << "Выберете сортировку:\n1. Быстрая сортировка\n2. b\n3. с\n4\n5\n6\nВвод: ";
+    cout << "Выберете сортировку:\n1. Быстрая сортировка\n2. Сортировка Шелла\n3. с\n4\n5\n6\nВвод: ";
     cin >> g;
     if (!(g < 1 || g > 6)) {
         cout << "\nВыберете направление:\n1. По возрастанию\n2. По убыванию\nВвод: ";
@@ -30,10 +30,13 @@ int main() {
             case 1:
                 switch (g) {
                 case 1:
-                    quick_sort(mass, 0, n-1);
+                    quick_sort(mass, 0, n - 1);
                     printmass(n, mass);
                     break;
-                case 2: break;
+                case 2:
+                    shell_sort(n, mass);
+                    printmass(n, mass);
+                    break;
                 case 3: break;
                 case 4: break;
                 case 5: break;
@@ -45,10 +48,13 @@ int main() {
             case 2:
                 switch (g) {
                 case 1:
-                    quick_sort_reverse(mass, 0, n-1);
+                    quick_sort_reverse(mass, 0, n - 1);
                     printmass(n, mass);
                     break;
-                case 2: break;
+                case 2:
+                    reverse_shell_sort(n, mass);
+                    printmass(n, mass);
+                    break;
                 case 3: break;
                 case 4: break;
                 case 5: break;
