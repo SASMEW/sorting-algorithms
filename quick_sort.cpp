@@ -1,17 +1,13 @@
 #include <iostream>
 using namespace std;
 
-void quick_sort(int* mass, int low, int high)
-{
-    if (low < high)
-    {
+void quick_sort(int* mass, int low, int high) {
+    if (low < high) {
         int pivot = mass[high];
         int i = low;
         int swap;
-        for (int j = low; j < high; j++)
-        {
-            if (mass[j] <= pivot)
-            {
+        for (int j = low; j < high; j++) {
+            if (mass[j] <= pivot) {
                 swap = mass[i];
                 mass[i] = mass[j];
                 mass[j] = swap;
@@ -27,17 +23,13 @@ void quick_sort(int* mass, int low, int high)
     }
 }
 
-void quick_sort_reverse(int* mass, int low, int high)
-{
-    if (low < high)
-    {
+void quick_sort_reverse(int* mass, int low, int high) {
+    if (low < high) {
         int pivot = mass[high];
         int i = low;
         int swap;
-        for (int j = low; j < high; j++)
-        {
-            if (mass[j] >= pivot)
-            {
+        for (int j = low; j < high; j++) {
+            if (mass[j] >= pivot) {
                 swap = mass[i];
                 mass[i] = mass[j];
                 mass[j] = swap;

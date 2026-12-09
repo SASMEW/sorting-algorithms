@@ -21,7 +21,7 @@ int main() {
     }
     printmass(n, mass);
     int g, h;
-    cout << "Выберете сортировку:\n1. Быстрая сортировка\n2. Сортировка Шелла\n3. Пузырьковая сортировка\n4. Сортировка слиянием\n5\n6\nВвод: ";
+    cout << "Выберете сортировку:\n1. Быстрая сортировка\n2. Сортировка Шелла\n3. Пузырьковая сортировка\n4. Сортировка слиянием\n5. Сортировка вставками\n6. Сортировка выбором\nВвод: ";
     cin >> g;
     if (!(g < 1 || g > 6)) {
         cout << "\nВыберете направление:\n1. По возрастанию\n2. По убыванию\nВвод: ";
@@ -49,8 +49,11 @@ int main() {
                     insertion_sort(n, mass);
                     printmass(n, mass);
                     break;
-                case 6: break;
-                default: cout << "Неверный ввод g!" << endl; break;
+                case 6: 
+                    selection_sort(n, mass);
+                    printmass(n, mass);
+                    break;
+                default: cout << "Неверный ввод!" << endl; break;
                 }
                 break;
             case 2:
@@ -75,12 +78,17 @@ int main() {
                     reverse_insertion_sort(n, mass);
                     printmass(n, mass);
                     break;
-                case 6: break;
-                default: cout << "Неверный ввод g!" << endl; break;
+                case 6: 
+                    reverse_selection_sort(n, mass);
+                    printmass(n, mass);
+                    break;
+                default: 
+                    cout << "Неверный ввод!" << endl;
+                    break;
                 }
                 break;
             default:
-                cout << "Неверный ввод h!\n";
+                cout << "Неверный ввод!\n";
                 break;
         }
     }

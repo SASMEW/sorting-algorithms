@@ -12,3 +12,6 @@ void reverse_merge_sort(int* arr, int left, int right);
 
 void insertion_sort(int n, int* arr);
 void reverse_insertion_sort(int n, int* arr);
+
+void selection_sort(int n, int* arr);
+void reverse_selection_sort(int n, int* arr);

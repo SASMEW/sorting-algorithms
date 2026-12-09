@@ -11,10 +11,12 @@ void merge_sort(int* arr, int left, int right) {
         int n2 = right - mid;
         int* grrleft = new int[n1];
         int* grrright = new int[n2];
-        for (i = 0; i < n1; i++)
+        for (i = 0; i < n1; i++) {
             grrleft[i] = arr[left + i];
-        for (j = 0; j < n2; j++)
+        }
+        for (j = 0; j < n2; j++) {
             grrright[j] = arr[mid + 1 + j];
+        }
         i = 0;
         j = 0;
         k = left;
@@ -53,10 +55,12 @@ void reverse_merge_sort(int* arr, int left, int right) {
         int n2 = right - mid;
         int* grrleft = new int[n1];
         int* grrright = new int[n2];
-        for (i = 0; i < n1; i++)
+        for (i = 0; i < n1; i++) {
             grrleft[i] = arr[left + i];
-        for (j = 0; j < n2; j++)
+        }
+        for (j = 0; j < n2; j++) {
             grrright[j] = arr[mid + 1 + j];
+        }
         i = 0;
         j = 0;
         k = left;
