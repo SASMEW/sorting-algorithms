@@ -41,13 +41,15 @@ int main() {
                     bubble_sort(n, mass);
                     printmass(n, mass);
                     break;
-                case 4: 
+                case 4:
                     merge_sort(mass, 0, n - 1);
                     printmass(n, mass);
                     break;
-                case 5: break;
+                case 5:
+                    insertion_sort(n, mass);
+                    printmass(n, mass);
+                    break;
                 case 6: break;
-                case 7: break;
                 default: cout << "Неверный ввод g!" << endl; break;
                 }
                 break;
@@ -65,13 +67,15 @@ int main() {
                     reverse_bubble_sort(n, mass);
                     printmass(n, mass);
                     break;
-                case 4: 
+                case 4:
                     reverse_merge_sort(mass, 0, n - 1);
                     printmass(n, mass);
                     break;
-                case 5: break;
+                case 5:
+                    reverse_insertion_sort(n, mass);
+                    printmass(n, mass);
+                    break;
                 case 6: break;
-                case 7: break;
                 default: cout << "Неверный ввод g!" << endl; break;
                 }
                 break;

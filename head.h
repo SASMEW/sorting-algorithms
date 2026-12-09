@@ -9,3 +9,6 @@ void reverse_bubble_sort(int n, int* arr);
 
 void merge_sort(int* arr, int left, int right);
 void reverse_merge_sort(int* arr, int left, int right);
+
+void insertion_sort(int n, int* arr);
+void reverse_insertion_sort(int n, int* arr);
